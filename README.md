@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Full-Stack Software Engineer</strong><br>
-  <em>Backend Specialist • Java • Spring Boot • Python • FastAPI • React</em>
+  <em>Backend • Java • Spring Boot • Python • FastAPI • React</em>
 </p>
 
 <p align="center">
