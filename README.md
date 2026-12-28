@@ -15,7 +15,7 @@
   <a href="https://github.com/SantoshaC1404">
     <img src="https://img.shields.io/badge/GitHub-SantoshaC1404-181717?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://github.com/SantoshaC1404/SantoshaC1404/blob/main/Santosha_C.pdf">
+  <s href="https://github.com/SantoshaC1404/SantoshaC1404/blob/main/Santosha_C.pdf">
     <img src="https://img.shields.io/badge/Resume-Download_PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
 </p>
@@ -56,7 +56,7 @@ Contributing to software development, system integration, testing, deployment, a
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,react,mysql,postgresql,mongodb,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,react,mysql,postgresql,mongodb,docker,git,github,kafka" />
 
 </p>
 
