@@ -15,7 +15,7 @@
   <a href="https://github.com/SantoshaC1404">
     <img src="https://img.shields.io/badge/GitHub-SantoshaC1404-181717?style=for-the-badge&logo=github"/>
   </a>
-  <s href="https://github.com/SantoshaC1404/SantoshaC1404/blob/main/Santosha_C.pdf">
+  <a href="https://github.com/SantoshaC1404/SantoshaC1404/blob/main/Santosha_C.pdf">
     <img src="https://img.shields.io/badge/Resume-Download_PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
 </p>
